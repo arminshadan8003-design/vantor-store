@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VANTOR | فروشگاه</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:#080808;
+color:white;
+font-family:Tahoma,Arial,sans-serif;
+}
+
+header{
+padding:25px 20px;
+text-align:center;
+border-bottom:1px solid #292929;
+}
+
+.logo{
+font-size:35px;
+font-weight:900;
+letter-spacing:5px;
+}
+
+header p{color:#999;font-size:12px}
+
+.hero{
+padding:55px 20px;
+text-align:center;
+background:linear-gradient(145deg,#191919,#050505);
+}
+
+.hero h1{font-size:34px;margin:0 0 15px}
+.hero p{color:#aaa;line-height:2}
+
+.container{
+padding:25px 16px;
+max-width:650px;
+margin:auto;
+}
+
+.section-title{
+font-size:21px;
+border-right:3px solid white;
+padding-right:10px;
+margin-bottom:20px;
+}
+
+.products{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:13px;
+}
+
+.product{
+background:#151515;
+border:1px solid #292929;
+border-radius:13px;
+padding:17px 12px;
+text-align:center;
+}
+
+.product .symbol{font-size:35px;margin:10px}
+.product h3{font-size:15px}
+.product p{font-size:12px;color:#999}
+
+.price{
+font-weight:bold;
+margin:15px 0;
+}
+
+button{
+border:0;
+background:white;
+color:black;
+padding:12px 18px;
+border-radius:8px;
+font-weight:bold;
+width:100%;
+cursor:pointer;
+}
+
+button:active{transform:scale(.98)}
+
+.contact{
+margin-top:30px;
+padding:22px;
+background:#151515;
+border:1px solid #292929;
+border-radius:12px;
+text-align:center;
+}
+
+.contact p{
+color:#aaa;
+font-size:13px;
+line-height:2;
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#777;
+font-size:12px;
+border-top:1px solid #292929;
+margin-top:35px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">VANTOR</div>
+<p>YOUR DIGITAL STORE</p>
+</header>
+
+<section class="hero">
+<h1>WELCOME TO VANTOR</h1>
+<p>فروشگاه محصولات دیجیتال و خدمات تلگرامی</p>
+</section>
+
+<main class="container">
+
+<h2 class="section-title">محصولات ما</h2>
+
+<div class="products">
+
+<div class="product">
+<div class="symbol">⚡</div>
+<h3>اشتراک VPN</h3>
+<p>اشتراک اینترنت</p>
+<div class="price">استعلام قیمت</div>
+<button onclick="order('اشتراک VPN')">سفارش محصول</button>
+</div>
+
+<div class="product">
+<div class="symbol">✦</div>
+<h3>خدمات تلگرام</h3>
+<p>خدمات و امکانات تلگرامی</p>
+<div class="price">استعلام قیمت</div>
+<button onclick="order('خدمات تلگرام')">سفارش محصول</button>
+</div>
+
+<div class="product">
+<div class="symbol">★</div>
+<h3>استار تلگرام</h3>
+<p>خدمات استار</p>
+<div class="price">استعلام قیمت</div>
+<button onclick="order('استار تلگرام')">سفارش محصول</button>
+</div>
+
+<div class="product">
+<div class="symbol">◈</div>
+<h3>سایر محصولات</h3>
+<p>محصولات دیجیتال</p>
+<div class="price">استعلام قیمت</div>
+<button onclick="order('سایر محصولات')">سفارش محصول</button>
+</div>
+
+</div>
+
+<div class="contact">
+<h3>ثبت سفارش</h3>
+<p>برای سفارش و اطلاع از قیمت محصولات با پشتیبانی VANTOR در ارتباط باشید.</p>
+<button onclick="order('مشاوره و پشتیبانی')">
+ارتباط با پشتیبانی
+</button>
+</div>
+
+</main>
+
+<footer>
+VANTOR © 2026
+<br><br>
+YOUR DIGITAL STORE
+</footer>
+
+<script>
+function order(product){
+
+const username="VANTOR_Digital_Bot";
+
+const message="سلام، برای خرید "+product+
+" از فروشگاه VANTOR پیام می‌دهم.";
+
+window.open(
+"https://t.me/"+username+"?text="+encodeURIComponent(message),
+"_blank"
+);
+
+}
+</script>
+
+</body>
+</html>
